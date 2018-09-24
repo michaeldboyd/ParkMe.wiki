@@ -1,4 +1,4 @@
-#Welcome to the ParkMe wiki!#
+# Welcome to the ParkMe wiki!
 
 ## The Problem:
 There just isn't enough parking around BYU. Think of that time you came home at 11pm and had to slowly drive down each block south of BYU. Your eyes scanning the curb like a hawk. The car driving in front of you becomes a hostile enemy as you frantically look for a place to leave your car. You find yourself getting further and further away from your apartment and your impending half marathon walk home begins to become a reality.
