@@ -1,3 +1,4 @@
+![Org Chart]( ParkMe/ParkMe-org.png )
 
 ### Front End Devs
 * Work with frontend lead to design, create and deliver frontend code by project timelines
