@@ -1,4 +1,4 @@
-![Org Chart]( https://github.com/michaeldboyd/ParkMe/blob/master/ParkMe-org.png)
+![Org Chart]( https://github.com/michaeldboyd/ParkMe/blob/master/docs/ParkMe-org.png)
 ## Team Leads
 ### Chief Architect (Jeremy):
 * Final word on design decisions
