@@ -4,7 +4,7 @@
 * The "add" button brings up a form to specify photo, location, and price
 * Initially Users and Sellers will have the same read/write privileges until authentication and roles are added
 * Users can select a parking space and reserve it for a specified amount of time (given start and end time)
-* A listing has a picture of the spot, a title referencing its location, and a price
+* A listing has a picture of the spot, a title referencing its location, status and a price
 * Listing items preview location picture and price
 * Listing pictures can be uploaded from the phone’s camera
 * The app is accessible through iOS and Android
@@ -19,3 +19,9 @@
 * Customers will be charged on a credit card/venmo/paypal account for parking spaces
 * Customers can search for parking spaces near their location using Google Maps
 * Sellers can upload picture of spot and add arrows and markup to explain where to park
+
+Stories:
+* User opens iOS app, selects available spot and reserves it from 10:00am to 10:55am
+* Seller opens Android app and adds a listing for a parking spot that includes photo, location, and price per hour
+
+
