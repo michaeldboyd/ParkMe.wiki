@@ -20,7 +20,7 @@
 * Customers can search for parking spaces near their location using Google Maps
 * Sellers can upload picture of spot and add arrows and markup to explain where to park
 
-Stories:
+# Stories:
 * User opens iOS app, selects available spot and reserves it from 10:00am to 10:55am
 * Seller opens Android app and adds a listing for a parking spot that includes photo, location, and price per hour
 
