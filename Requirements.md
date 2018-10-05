@@ -10,10 +10,10 @@
 * Pop-up error dialogs will be used to communicate errors to users (double booking, server error)
 
 # Additional Features (Potentially out of scope):
-Authentication and logging in to view others’ parking spaces
-Customers can reserve an available parking space
-Parking listings have a geolocation feature using Google Maps to pinpoint the location
-Customers can define their location
-Customers will be charged on a credit card/venmo/paypal account for parking spaces
-Customers can search for parking spaces near their location using Google Maps
-Sellers can upload picture of spot and add arrows and markup to explain where to park
+* Authentication and logging in to view others’ parking spaces
+* Customers can reserve an available parking space
+* Parking listings have a geolocation feature using Google Maps to pinpoint the location
+* Customers can define their location
+* Customers will be charged on a credit card/venmo/paypal account for parking spaces
+* Customers can search for parking spaces near their location using Google Maps
+* Sellers can upload picture of spot and add arrows and markup to explain where to park
