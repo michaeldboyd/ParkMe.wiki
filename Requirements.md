@@ -1,6 +1,7 @@
 # Core Requirements:
 * Users can view a list of available parking spaces
 * Sellers can add a new listing for a parking space using an "add" button found on the listings page
+* The "add" button brings up a form to specify photo, location, and price
 * Initially Users and Sellers will have the same read/write privileges until authentication and roles are added
 * Users can select a parking space and reserve it for a specified amount of time (given start and end time)
 * A listing has a picture of the spot, a title referencing its location, and a price
