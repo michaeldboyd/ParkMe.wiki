@@ -5,7 +5,7 @@
 * Users can select a parking space and reserve it for a specified amount of time (given start and end time)
 * A listing has a picture of the spot, a title referencing its location, and a price
 * Listing items preview location picture and price
-* Listing pictures
+* Listing pictures can be uploaded from the phone’s camera
 * The app is accessible through iOS and Android
 * Listing statuses are updated in real-time so two users can’t book the same spot
 * Pop-up error dialogs will be used to communicate errors to users (double booking, server error)
