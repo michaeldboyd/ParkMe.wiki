@@ -11,6 +11,12 @@
 * Listing statuses are updated in real-time so two users can’t book the same spot
 * Pop-up error dialogs will be used to communicate errors to users (double booking, server error)
 
+# 11/12
+Barebones app that displays list of parking spaces. Parking space can be selected and reserved and unreserved. Parking spaces can also be added using a basic form. Any user can do all of the above.
+
+# 12/10
+Iteration on app adding in some additional features from below (authentication, roles and a backend not dependent on Firebase). Would also like to sharpen UI and add support for reserving between specific times.
+
 # Additional Features (Potentially out of scope):
 * Authentication and logging in to view others’ parking spaces
 * Customers can reserve an available parking space
