@@ -10,5 +10,5 @@ PDF version [here](https://drive.google.com/open?id=1kFln3FWxEKBcdREoPtpT2u4SFWZ
 ![](https://github.com/michaeldboyd/ParkMe/blob/master/docs/Front%20End%20Gantt.png)
 PDF version [here](https://drive.google.com/open?id=1r8grtoeeD8GkStGTCiiIIzhiMheiBuxo)
 ## Frontend PERT
-![](https://github.com/michaeldboyd/ParkMe/blob/master/docs/FrontendPERT.png)
+![](https://github.com/michaeldboyd/ParkMe/blob/master/docs/Frontend-PERT.png)
 PDF version [here](https://drive.google.com/open?id=1Pr_j1hZXZ6Z1jDzUWycYtAaedrkjTN5r)
