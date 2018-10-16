@@ -6,8 +6,9 @@ ParkMe aims to solve the problem of finding parking by letting people everywhere
 
 # Front End
 
-# Back End
-
-# Database
+# Back End / Database
 
 # Problems
+* Understanding and maintaining consistency with implementation of Redux
+* Proper Routing between views
+* Clean and readable CSS when adding styles to components
