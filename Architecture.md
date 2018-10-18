@@ -64,27 +64,27 @@ Our RESTful API will be created by running Node.js and Express on our host. The 
 
 GET host_url/api/displayListings
 
-This API call returns all parking spot listings saved in the database. 
+This API call returns all parking_spot listings saved in the database. 
 
 
 GET host_url/api/viewListing
 
-This API call returns a specific listing from the database when given a listing id.
+This API call returns a specific parking_spot listing from the database when given a parking_id.
 
 
 POST host_url/api/addListing
 
-This API call takes the body of the POST request and adds a new parking spot listing to the database. The client is responsible for sending all the required information to create a new listing.
+This API call takes the body of the POST request and adds a new parking_spot listing to a user in the database. The client is responsible for sending all the required information to create a new parking_spot listing.
 
 
 POST host_url/api/reserveListing
 
-This API call takes the body of the POST request and reserves a specific parking spot. In the body, the client will send the listing's id and the user who will be reserving the parking spot. The backend will verify that the parking spot is available to reserve before responding with a 200 code. If the parking spot cannot be reserved an error will be returned to the client. 
+This API call takes the body of the POST request and reserves a specific parking_spot. In the body, the client will send the parking_id and the user_id who will be reserving the parking spot. The backend will verify that the parking spot is available to reserve before responding with a 200 code. If the parking_spot cannot be reserved an error will be returned to the client. 
 
 
 POST host_url/api/deleteListing
 
-This API call takes the body of the POST request and deletes a specific parking spot listing. In the body, the client will send the listing's ID which should be deleted. The backend will then delete the stored listing in the database. 
+This API call takes the body of the POST request and deletes a specific parking_spot listing. In the body, the client will send the parking_id which should be deleted. The backend will then delete the parking_spot in the database. 
 
 
 
