@@ -8,6 +8,44 @@ ParkMe aims to solve the problem of finding parking by letting people everywhere
 
 # Back End / Database
 
+## Technologies & Services
+### Technologies
+* Node.js
+* Express
+* PM2
+
+### Services
+* AWS Ec2
+* AWS S3
+* Firebase
+
+## Hosting
+To host the backend we'll be using an AWS EC2 t2.micro instance. It will be setup with a Bitnami AMI. This instance type is free for 12 months. In the future, when scaling, we will first move to a larger host before scaling horizontally. To monitor our host's processes we will use PM2. This is a great process manager for servers running Node.js.
+
+## Database
+We will be using Firebase initially as our database. It is easily scalable and has an API automatically setup for accessing and storing data. This will allow us to easily store and query: parking spots, users information and reservations.  If we have time, Firebase will also handle all of our user authentication for us. 
+
+## API
+Our RESTful API will be created by running Node.js and Express on our host. The API will allow the frontend to communicate with the backend who in turn controls access to the database. 
+
+### API routes:
+
+GET host_url/api/displayListings
+This API call returns all parking spot listings saved in the database. 
+
+GET host_url/api/viewListing
+This API call returns a specific listing from the database when given a listing id.
+
+POST host_url/api/addListing
+This API call takes the body of the POST request and adds a new parking spot listing to the database. The client is responsible for sending all the required information to create a new listing.
+
+POST host_url/api/reserveListing
+This API call takes the body of the POST request and reserves a specific parking spot. In the body, the client will send the listing's id and the user who will be reserving the parking spot. The backend will verify that the parking spot is available to reserve before responding with a 200 code. If the parking spot cannot be reserved an error will be returned to the client. 
+
+POST host_url/api/deleteListing
+This API call takes the body of the POST request and deletes a specific parking spot listing. In the body, the client will send the listing's ID which should be deleted. The backend will then delete the stored listing in the database. 
+
+
 # Problems
 * Understanding and maintaining consistency with implementation of Redux
 * Proper Routing between views
