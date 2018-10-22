@@ -4,8 +4,6 @@ ParkMe aims to solve the problem of finding parking by letting people everywhere
 # Overall
 ![](https://github.com/michaeldboyd/ParkMe/blob/master/docs/architecture.png)
 
-# Front End
-
 # Back End / Database
 
 ## Technologies & Services
