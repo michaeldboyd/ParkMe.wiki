@@ -1,5 +1,3 @@
-# Test Plan and Specification
-
 ## Objective
 This document outlines the scope, strategies, and schedule that we will use when testing our app. This will be used in conjunction with the requirements document to provide appropriate milestones for the ParkMe development process. Most major decisions in this document were made by the project manager and chief architect, based on previous experience and the limited scope and time of our project. Our team does not have anyone dedicated to QA, instead deciding to have developer do their own QA and test writing for all code written.
 
