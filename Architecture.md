@@ -60,31 +60,135 @@ Our RESTful API will be created by running Node.js and Express on our host. The 
 
 ### API routes:
 
-GET host_url/api/displayListings
+#### GET all listings
+This API call returns a list of all parking_spot listings saved in the database. 
+##### Request
+```
+GET http://3.16.22.45:3000/api/listings
+```
+##### Response (BODY)
+```
+{
+    "listings": [
+        {
+            "id": 1,
+            "owner_id": 1,
+            "cost_per_hour": 30,
+            "parking_image_path": "S3/parking/1234.img",
+            "description": "Its a good spot. Spot is left side of driveway.",
+            "street_address": "123 Party Ln.",
+            "city": "Provo",
+            "state": "UT",
+            "zip": "84604",
+            "first_name": "Jordan",
+            "last_name": "Ferrell",
+            "user_image_path": "S3/users/jordan.img"
+        },
+        {
+            "id": 2,
+            "owner_id": 106,
+            "cost_per_hour": 22,
+            "parking_image_path": "https://s3.us-east-2.amazonaws.com/park-me/parking_spots/fake-images/Unilock_Burssels-Block-Entrance-and-Driveway.jpg",
+            "description": "Lorem ipsum dolor amet shaman food truck bitters blog poutine everyday carry cardigan asymmetrical keytar. Taxidermy chia drinking vinegar post-ironic small batch poutine fixie fanny pack mixtape pok pok tumblr lyft man bun letterpress unicorn. Irony iPhone VHS organic shoreditch. Hoodie biodiesel pabst, kinfolk waistcoat pitchfork locavore viral hammock. Raw denim literally waistcoat deep v vexillologist poutine sustainable lomo YOLO single-origin coffee gentrify shaman bicycle rights artisan narwhal. IPhone hexagon food truck ethical selvage copper mug, whatever deep v vexillologist edison bulb enamel pin offal palo santo.",
+            "street_address": "7860 Pouros Neck",
+            "city": "Nolantown",
+            "state": "Ohio",
+            "zip": "73570",
+            "first_name": "Charles",
+            "last_name": "Lopez",
+            "user_image_path": "https://s3.us-east-2.amazonaws.com/park-me/users/blank-profile-picture.png"
+        }]
+}
+```
 
-This API call returns all parking_spot listings saved in the database. 
+#### GET single listing
+This API call returns a specific parking_spot listing from the database when given a parking_id in the url.
+##### Request
+```
+GET http://3.16.22.45:3000/api/listing/$PARKING_ID
+```
+##### Response (BODY)
+```
+{
+    "listing": {
+        "id": 10,
+        "owner_id": 443,
+        "cost_per_hour": 17,
+        "parking_image_path": "https://s3.us-east-2.amazonaws.com/park-me/parking_spots/fake-images/how-to-fill-driveway-cracks.35.jpg",
+        "description": "Lorem ipsum dolor amet shaman food truck bitters blog poutine everyday carry cardigan asymmetrical keytar. Taxidermy chia drinking vinegar post-ironic small batch poutine fixie fanny pack mixtape pok pok tumblr lyft man bun letterpress unicorn. Irony iPhone VHS organic shoreditch. Hoodie biodiesel pabst, kinfolk waistcoat pitchfork locavore viral hammock. Raw denim literally waistcoat deep v vexillologist poutine sustainable lomo YOLO single-origin coffee gentrify shaman bicycle rights artisan narwhal. IPhone hexagon food truck ethical selvage copper mug, whatever deep v vexillologist edison bulb enamel pin offal palo santo.",
+        "street_address": "226 Graham Wall",
+        "city": "Morarton",
+        "state": "Louisiana",
+        "zip": "22177"
+    }
+}
+```
 
+#### POST new user
+This API call creates a new user. It takes the body of the POST request and creates a new user in the database.
 
-GET host_url/api/viewListing
+##### Request
+```
+POST http://3.16.22.45:3000/api/user
+```
+##### Example Request Body:
+```
+{
+        "first_name": "Brian",
+        "last_name": "Otte",
+        "email": "brian@alaska.com",
+        "password_hash": "blachalsdkfalsdhfaodfhaosdfh1471982349123419236",
+        "user_image_path": "https://s3.us-east-2.amazonaws.com/user/brian.jpg",
+        "zip": "99019"
+}
+```
 
-This API call returns a specific parking_spot listing from the database when given a parking_id.
-
-
-POST host_url/api/addListing
-
+#### POST new single listing
 This API call takes the body of the POST request and adds a new parking_spot listing to a user in the database. The client is responsible for sending all the required information to create a new parking_spot listing.
 
+##### Request
+```
+POST http://3.16.22.45:3000/api/listing
+```
+##### Example Request Body:
+```
+{
+	"owner_id": 100,
+        "cost_per_hour": 20,
+        "image_path": "https://s3.us-east-2.amazonaws.com/park-me/parking_spots/fake-images/how-to-fill-driveway-cracks.35.jpg",
+        "description": "Lorem ipsum dolor amet shaman food truck bitters blog poutine everyday carry cardigan.",
+        "street_address": "226 Lindsey Wall",
+        "city": "Langley",
+        "state": "Washington",
+        "zip": "22177"
+}
+```
 
-POST host_url/api/reserveListing
-
+#### POST new reservation
 This API call takes the body of the POST request and reserves a specific parking_spot. In the body, the client will send the parking_id and the user_id who will be reserving the parking spot. The backend will verify that the parking spot is available to reserve before responding with a 200 code. If the parking_spot cannot be reserved an error will be returned to the client. 
 
+##### Request
+```
+POST http://3.16.22.45:3000/api/reservation
+```
+##### Example Request Body:
+```
+{
+        "renter_id": 100,
+        "spot_id": 55,
+        "start_datetime": 5555590000,
+        "end_datetime": 5555990419,
+        "is_cancelled": 0
+}
+```
 
-POST host_url/api/deleteListing
+#### DELETE new reservation
+This API call deletes a specific reservation when given the reservation id in the url.
 
-This API call takes the body of the POST request and deletes a specific parking_spot listing. In the body, the client will send the parking_id which should be deleted. The backend will then delete the parking_spot in the database. 
-
-
+##### Request
+```
+DELETE http://3.16.22.45:3000/api/reservation/$RESERVATION_ID
+```
 
 # Problems
 * Understanding and maintaining consistency with implementation of Redux
