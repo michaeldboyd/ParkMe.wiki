@@ -1,4 +1,4 @@
-### 10/27/18: [Google Sheet](https://docs.google.com/spreadsheets/d/1ZkoN_UufubTLLOxo5IrgmopsbW3EVkhLtW7Y71PR2uM/edit?usp=sharing)
+### 10/27/18: [Google Sheet](https://docs.google.com/spreadsheets/d/134tUsiexv4X8-uMJmNuAWM_VfP1MWS4EXMWx4G5aIdo)
 
 ### 10/20/18: [Google Sheet](https://docs.google.com/spreadsheets/d/121xVMsJ3ikl_HovfHBnmYk-LDgZNYG2yVwvZaYlolZ8/edit?usp=sharing)
 
