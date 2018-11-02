@@ -53,7 +53,7 @@ This is the schema of the nested parking spot objects in an array within users. 
 | city            | City where parking spot is located            | 
 | state           | State where parking spot is located (Ex: "UT" not "Utah") | 
 | zip_code        | Zip code of where the parking spot is (Ex: 56011 or 56011-1012)| 
-| reserved        | This is a boolean that indicates whether the spot is available or taken| 
+| is_reserved     | This is a boolean that indicates whether the spot is available or taken| 
 
 ## API
 Our RESTful API will be created by running Node.js and Express on our host. The API will allow the frontend to communicate with the backend who in turn controls access to the database. 
@@ -82,7 +82,8 @@ GET http://3.16.22.45:3000/api/listings
             "zip": "84604",
             "first_name": "Jordan",
             "last_name": "Ferrell",
-            "user_image_path": "S3/users/jordan.img"
+            "user_image_path": "S3/users/jordan.img",
+            "is_reserved": 0
         },
         {
             "id": 2,
@@ -96,7 +97,8 @@ GET http://3.16.22.45:3000/api/listings
             "zip": "73570",
             "first_name": "Charles",
             "last_name": "Lopez",
-            "user_image_path": "https://s3.us-east-2.amazonaws.com/park-me/users/blank-profile-picture.png"
+            "user_image_path": "https://s3.us-east-2.amazonaws.com/park-me/users/blank-profile-picture.png",
+            "is_reserved": 1
         }]
 }
 ```
@@ -119,7 +121,8 @@ GET http://3.16.22.45:3000/api/listing/$PARKING_ID
         "street_address": "226 Graham Wall",
         "city": "Morarton",
         "state": "Louisiana",
-        "zip": "22177"
+        "zip": "22177",
+        "is_reserved": 1
     }
 }
 ```
