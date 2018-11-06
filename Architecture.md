@@ -90,7 +90,7 @@ GET http://3.16.22.45:3000/api/listings
             "owner_id": 106,
             "cost_per_hour": 22,
             "parking_image_path": "https://s3.us-east-2.amazonaws.com/park-me/parking_spots/fake-images/Unilock_Burssels-Block-Entrance-and-Driveway.jpg",
-            "description": "Lorem ipsum dolor amet shaman food truck bitters blog poutine everyday carry cardigan asymmetrical keytar. Taxidermy chia drinking vinegar post-ironic small batch poutine fixie fanny pack mixtape pok pok tumblr lyft man bun letterpress unicorn. Irony iPhone VHS organic shoreditch. Hoodie biodiesel pabst, kinfolk waistcoat pitchfork locavore viral hammock. Raw denim literally waistcoat deep v vexillologist poutine sustainable lomo YOLO single-origin coffee gentrify shaman bicycle rights artisan narwhal. IPhone hexagon food truck ethical selvage copper mug, whatever deep v vexillologist edison bulb enamel pin offal palo santo.",
+            "description": "Lorem ipsum dolor amet shaman food truck bitters blog poutine everyday carry cardigan asymmetrical keytar. Taxidermy chia drinking vinegar post-ironic small batch poutine fixie fanny pack mixtape pok pok tumblr lyft man bun letterpress unicorn.",
             "street_address": "7860 Pouros Neck",
             "city": "Nolantown",
             "state": "Ohio",
@@ -182,6 +182,20 @@ POST http://3.16.22.45:3000/api/reservation
         "start_datetime": 5555590000,
         "end_datetime": 5555990419,
         "is_cancelled": 0
+}
+```
+
+#### PUT reserves or unreserve a parking_spot
+This API call reserves and unreserve a parking spot. The parking spot id is given in the URL and in the body of the PUT request it says whether to reserve (1) or unreserve (0) that parking spot. A boolean of 0 or 1 is used.
+
+##### Request
+```
+PUT http://3.16.22.45:3000/api/listing/$PARKING_ID
+```
+##### Example Request Body:
+```
+{
+        "is_reserved": 1
 }
 ```
 
