@@ -1,4 +1,8 @@
-### 11/3/18: [Google Sheet(https://docs.google.com/spreadsheets/d/1lcq7WGVWAwrU4ujRmbjuPG2xvFde3XjsMZD8EXpyFyo/edit?usp=sharing)
+### 11/17/18: [Google Sheet](https://docs.google.com/spreadsheets/d/1wVdQDlIfLWH1yDx0JrWyunztqUB-7-sixv7X3EkrsH4/edit?usp=sharing)
+
+### 11/10/18: [Google Sheet](https://docs.google.com/spreadsheets/d/1wvKczzC28HELPmG-49LXUm763Yv4u47Gr7i6XSzx8as/edit?usp=sharing)
+
+### 11/3/18: [Google Sheet](https://docs.google.com/spreadsheets/d/1lcq7WGVWAwrU4ujRmbjuPG2xvFde3XjsMZD8EXpyFyo/edit?usp=sharing)
 
 ### 10/27/18: [Google Sheet](https://docs.google.com/spreadsheets/d/134tUsiexv4X8-uMJmNuAWM_VfP1MWS4EXMWx4G5aIdo)
 
