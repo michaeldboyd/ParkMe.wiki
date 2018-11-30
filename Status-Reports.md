@@ -1,3 +1,5 @@
+### 12/1/18: [Google Sheet](https://docs.google.com/spreadsheets/d/16xngHmexABy-vDjJPlicVNX8ZHKWTgA0hhviMhc7X7w/edit?usp=sharing)
+
 ### 11/17/18: [Google Sheet](https://docs.google.com/spreadsheets/d/1wVdQDlIfLWH1yDx0JrWyunztqUB-7-sixv7X3EkrsH4/edit?usp=sharing)
 
 ### 11/10/18: [Google Sheet](https://docs.google.com/spreadsheets/d/1wvKczzC28HELPmG-49LXUm763Yv4u47Gr7i6XSzx8as/edit?usp=sharing)
