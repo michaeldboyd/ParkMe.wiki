@@ -82,6 +82,8 @@ GET http://3.16.22.45:3000/api/listings
             "city": "Provo",
             "state": "UT",
             "zip": "84604",
+            "latitude": 38.9146701,
+            "longitude": -77.01264680000001,
             "first_name": "Jordan",
             "last_name": "Ferrell",
             "user_image_path": "S3/users/jordan.img",
@@ -97,6 +99,8 @@ GET http://3.16.22.45:3000/api/listings
             "city": "Nolantown",
             "state": "Ohio",
             "zip": "73570",
+            "latitude": 38.9146701,
+            "longitude": -77.01264680000001,
             "first_name": "Charles",
             "last_name": "Lopez",
             "user_image_path": "https://s3.us-east-2.amazonaws.com/park-me/users/blank-profile-picture.png",
@@ -124,6 +128,8 @@ GET http://3.16.22.45:3000/api/listing/$PARKING_ID
         "city": "Morarton",
         "state": "Louisiana",
         "zip": "22177",
+        "latitude": 38.9146701,
+        "longitude": -77.01264680000001,
         "is_reserved": 1
     }
 }
