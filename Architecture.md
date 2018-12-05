@@ -52,7 +52,9 @@ This is the schema of the nested parking spot objects in an array within users. 
 | street_address  | Parking spot's street address (Ex: 55 West 1000 North APT#506) | 
 | city            | City where parking spot is located            | 
 | state           | State where parking spot is located (Ex: "UT" not "Utah") | 
-| zip_code        | Zip code of where the parking spot is (Ex: 56011 or 56011-1012)| 
+| zip_code        | Zip code of where the parking spot is (Ex: 56011 or 56011-1012)|
+| latitude        | Latitude coordinate of the parking spot address |
+| longitude       | Longitude coordinate of the parking spot address |
 | is_reserved     | This is a boolean that indicates whether the spot is available or taken| 
 
 ## API
